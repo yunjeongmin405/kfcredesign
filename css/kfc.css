@@ -1,0 +1,420 @@
+@charset "utf-8";
+
+@import url('https://fonts.googleapis.com/css2?family=Kdam+Thmor+Pro&display=swap');
+
+@font-face {
+    font-family: 'Pretendard-Regular';
+    src: url('https://fastly.jsdelivr.net/gh/Project-Noonnu/noonfonts_2107@1.1/Pretendard-Regular.woff') format('woff');
+    font-weight: 400;
+    font-style: normal;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-family: 'Pretendard-Regular';
+    font-size: 10px;
+}
+
+ul {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+}
+
+i {
+    font-size: 6rem;
+}
+
+h1 {
+    font-size: 4.8rem;
+    font-family: "Kdam Thmor Pro", sans-serif;
+    font-weight: 500;
+}
+
+p {
+    font-size: 1.2rem;
+}
+
+/* header */
+
+header {
+    width: 100%;
+    height: 100px;
+    background-color: #f8f8f8;
+    position: fixed;
+    z-index: 99999;
+}
+
+header .inner {
+    width: 80%;
+    margin: 0 auto;
+    padding-top: 100px;
+    transform: translate(0,-50%);
+    display: flex;
+    justify-content: space-between;
+    gap: 180px;
+}
+
+header .inner .hMenu .menu {
+    width: 886px;
+    height: 24px;
+    display: flex;
+    justify-content: space-between;
+    transition: all 0.3s;
+}
+
+header .inner .hMenu .menu li a {
+    font-size: 2rem;
+    color: #000;
+    font-weight: 500;
+}
+
+header .inner .hMenu .menu li ul {
+    background-color: #fff;
+    border-radius: 25px;
+    visibility: hidden;
+    text-align: center;
+    display: none;
+}
+
+header .inner .hMenu .menu:hover li ul {
+    visibility: visible;
+}
+
+header .inner .hMenu .menu li ul li {
+    padding: 10px;
+}
+
+header .inner .hMenu .menu li ul li a {
+    font-size: 1.6rem;
+    color: #888;
+}
+
+header .inner .hMenu .menu li ul li a:hover {
+    color: #000;
+}
+
+header .inner .login {
+    width: 150px;
+    height: 20px;
+    display: flex;
+    justify-content: space-between;
+}
+
+header .inner .login a{
+    color: #aaa;
+    font-size: 1.8rem;
+}
+
+main {
+    width: 100%;
+    height: auto;
+    padding-top: 100px;
+    background-color: #f8f8f8;
+}
+
+/* sec1 */
+
+.sec1 .mainBanner{
+    width: 100%;
+    height: 516px;
+    background: url(../images/lunch2.png) no-repeat center/cover;
+    cursor: pointer;
+}
+
+.sec1 .contentBox {
+    width: 80%;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    padding-top: 50px;
+}
+
+.sec1 .contentBox img {
+    width: 476px;
+    height: 171px;
+    border-radius: 20px;
+}
+
+/* sec2 */
+
+.sec2 {
+    width: 80%;
+    margin: 150px auto;
+    height: auto;
+    position: relative;
+}
+
+.sec2 .contentBox {
+    width: 100%;
+    height: 870px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    gap: 40px;
+}
+
+.sec2 .contentBox .txtBox {
+    position: relative;
+}
+
+.sec2 .contentBox .txtBox button {
+    font-family: 'Pretendard-Regular';
+    font-weight: 500;
+    font-size: 1.8rem;
+    width: 250px;
+    height: 50px;
+    color: #D63329;
+    border: 1px solid #D63329;
+    border-radius: 20px;
+    background-color: #f8f8f8;
+    transition: all .3s;
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.sec2 .contentBox .txtBox button:hover {
+    color: #fff;
+    background-color: #D63329;
+    cursor: pointer;
+}
+
+.sec2 .contentBox #gridItem h3 {
+    font-size: 1.8rem;
+    font-weight: 500;
+}
+
+.sec2 .contentBox #gridItem:nth-child(1) {
+    grid-row: 1/3;
+}
+
+.sec2 .contentBox .itemBox {
+    background-color: #fff;
+    text-align: center;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.sec2 .contentBox .itemBox .img1 {
+    margin: 0 auto;
+    width: 90%;
+    height: 350px;
+    background: url(../images/chizzabox.png) no-repeat center/contain;
+}
+
+.sec2 .contentBox .itemBox .img2 {
+    margin: 0 auto;
+    width: 90%;
+    height: 350px;
+    background: url(../images/chibabpack.png) no-repeat center/contain;
+}
+
+.sec2 .contentBox .itemBox .img3 {
+    margin: 0 auto;
+    width: 90%;
+    height: 350px;
+    background: url(../images/partypack.png) no-repeat center/contain;
+}
+
+/* sec3 */
+
+.sec3 {
+    width: 80%;
+    height: 100vh;
+    margin: 100px auto;
+    position: relative;
+}
+
+.sec3 .tBox {
+    display: flex;
+    justify-content: space-between;
+}
+
+.sec3 .tBox .errowBox {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.sec3 .tBox .errowBox .errow {
+    cursor: pointer;
+}
+
+.sec3 .eBanner {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    position: absolute;
+    top: 80px;
+    left: 0;
+}
+
+.sec3 .eBanner img {
+    cursor: pointer;
+}
+
+/* sec4 */
+
+.sec4 {
+    width: 100%;
+    height: 100vh;
+    background: url(../images/sec4bg.jpg) no-repeat center/cover;
+}
+
+.sec4 .contentBox {
+    width: 80%;
+    margin: 0 auto;
+    padding-top: 100px;
+}
+
+.sec4 .contentBox .content1 {
+    display: flex;
+    justify-content: space-between;
+}
+
+.sec4 .contentBox .content1 .txtBox {
+    width: 190px;
+    height: 137px;
+    text-align: center;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+}
+
+.sec4 .contentBox .content1 .txtBox h1 {
+    grid-column: 1/3;
+    grid-row: 1/2;
+}
+
+.sec4 .contentBox .content1 .txtBox #snsIcon {
+    width: 60px;
+    height: 60px;
+    cursor: pointer;
+}
+
+.sec4 .contentBox .content2 {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    padding-top: 40px;
+}
+
+.sec4 .contentBox .content2 #items {
+    width: 300px;
+    height: 300px;
+    background-color: salmon;
+    cursor: pointer;
+    border-radius: 20px;
+}
+
+.sec4 .contentBox .content2 .item1 {
+    background: url(../images/insta1.png) no-repeat center/cover;
+}
+
+.sec4 .contentBox .content2 .item2 {
+    background: url(../images/insta2.png) no-repeat center/cover;
+}
+
+.sec4 .contentBox .content2 .item3 {
+    background: url(../images/insta3.png) no-repeat center/cover;
+}
+
+.sec4 .contentBox .content2 .item4 {
+    background: url(../images/insta4.png) no-repeat center/cover;
+}
+
+/* footer */
+
+footer {
+    width: 100%;
+    height: 330px;
+    background-color: #000;
+}
+
+footer .inner {
+    width: 80%;
+    margin: 0 auto;
+    padding-top: 40px;
+}
+
+footer .inner .contentBox {
+    display: flex;
+    justify-content: space-between;
+}
+
+footer .inner .contentBox .contentBox1 a, footer .inner .contentBox .contentBox1 p, footer .inner .contentBox .contentBox2 ul li ul li {
+    color: #888;
+}
+
+footer .inner .contentBox .contentBox1 .txtBox1 {
+    width: 675px;
+    display: flex;
+    justify-content: space-between;
+    padding-top: 40px;
+}
+
+footer .inner .contentBox .contentBox1 .txtBox1 a {
+    font-size: 1.4rem;
+    text-decoration: none;
+}
+
+footer .inner .contentBox .contentBox1 .txtBox1 a:nth-child(1) {
+    color: #DEAC55;
+}
+
+footer .inner .contentBox .contentBox1 .txtBox2 {
+    padding-top: 50px;
+}
+
+footer .inner .contentBox .contentBox1 .txtBox2 p {
+    font-size: 1.2rem;
+    line-height: 1.5;
+}
+
+footer .inner .contentBox .contentBox1 .txtBox3 {
+    padding-top: 30px;
+}
+
+footer .inner .contentBox .contentBox2 {
+    width: 480px;
+    height: 122px;
+    padding-top: 40px;
+}
+
+footer .inner .contentBox .contentBox2 .fMenu a {
+    color: #ccc;
+}
+
+footer .inner .contentBox .contentBox2 .fMenu {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+footer .inner .contentBox .contentBox2 .fMenu li {
+    font-size: 1.5rem;
+    font-weight: 600;
+}
+
+footer .inner .contentBox .contentBox2 .fMenu li ul {
+    padding-top: 20px;
+}
+
+footer .inner .contentBox .contentBox2 .fMenu li ul li {
+    padding-bottom: 5px;
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+
+footer .inner .contentBox .contentBox2 .fMenu li ul li a {
+    color: #888;
+}
